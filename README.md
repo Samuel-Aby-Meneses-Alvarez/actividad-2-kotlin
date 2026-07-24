@@ -1,4 +1,4 @@
-<<<<<<< 329fc05
+<<<<<<< 329fc05 
 # actividad-2-kotlin
 =======
 # 🟣 Ejercicios Básicos de Kotlin
